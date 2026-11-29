@@ -1,4 +1,4 @@
-# Selección del buck y sus componentes (U1, L1, C1, C2, R2)
+# Selección del convertidor Buck y dimensionamiento de sus componentes (U1, L1, C1, C2, R2)
 
 Selección y justificación de la etapa buck con el TPS62162: salida nominal de 3,3 V,
 hasta 1 A (capacidad del chip), con entrada de 5-12 V (objetivo de diseño; el chip admite 3-17 V).
