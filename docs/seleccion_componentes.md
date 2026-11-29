@@ -39,8 +39,7 @@ Notas de la tabla:
 - En la salida, el rango resultante es 3,20 a 3,40 V en PWM y 3,18 a 3,43 V en ahorro de energía,
   dentro del rango de 1,7 a 3,6 V del STM32F411.
 - Se diseña para 1 A porque la carga futura es incierta. El consumo real será mucho menor.
-- A partir de qué corriente el chip pasa a modo de ahorro de energía lo da la ecuación 9 del datasheet,
-  que no pudimos leer. Queda como pendiente.
+- A partir de qué corriente el chip pasa a modo de ahorro de energía lo da la ecuación 9 del datasheet, queda como pendiente.
 
 ## 2. Inductor
 
