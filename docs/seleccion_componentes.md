@@ -67,7 +67,7 @@ Combinaciones de la tabla 2 (valores nominales, con ±20 % de variación asumida
 - [ ] Medir la eficiencia real (hoy es un supuesto de 85 %).
 - [ ] Sumar R2 a la lista de piezas de la sección 0 de `proteccion_entrada.md`.
 
-## 4. Próximos renglones
+## 4. Próximos conceptos
 
 1. Corriente de saturación del inductor: IL(max) = Iout + ΔIL/2, más 20 % de margen.
 2. Capacitores C1 y C2: valor, tensión y DC bias.
