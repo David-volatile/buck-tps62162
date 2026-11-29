@@ -26,7 +26,7 @@ Fuentes:
 | Corriente de salida | hasta 1 A | Capacidad del chip; no verificada en la placa |
 | Carga | STM32F411, VDD de 1,7 a 3,6 V | Datasheet ST |
 | Consumo del núcleo | ~10 mA a 100 MHz, periféricos apagados (100 µA/MHz) | Datasheet ST |
-| Corriente total | ±200 mA | **Supuesto de uso** (estimación del diseño, sin medir) |
+| Corriente total estimada | 200 mA | **Supuesto de uso** (estimación del diseño, sin medir) |
 | Consumo total | a definir | Depende de periféricos, sensores y LEDs |
 | Ripple máximo | a definir; cuanto menor, mejor | Sensibilidad de IMU, barómetro y magnetómetro |
 | Inductor | apantallado (shielded) | Decisión de diseño: magnetómetro cercano |
