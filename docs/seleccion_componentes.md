@@ -1,0 +1,77 @@
+# Selección del buck y sus componentes (U1, L1, C1, C2, R2)
+
+Selección y justificación de la etapa buck con el TPS62162: salida nominal de 3,3 V,
+hasta 1 A (capacidad del chip), con entrada de 5-12 V (objetivo de diseño; el chip admite 3-17 V).
+Cada valor está respaldado por un datasheet o marcado como decisión de diseño o supuesto.
+El propio datasheet aclara que su capítulo de aplicación no forma parte de la especificación,
+así que todos los valores deben validarse con pruebas.
+
+> **Estado: borrador.** Faltan las secciones de corriente de saturación, capacitores, pull-up de PG y huellas.
+
+Fuentes:
+- TPS62160/61/62/63, "3-V to 17-V, 1-A Step-Down Converters with DCS-Control"
+  (Texas Instruments, SLVSAM2E, mayo 2017). Consultado el 2026-11-27.
+  Secciones usadas: 7.5 (características eléctricas), 9.2.2.3 a 9.2.2.7 (selección de componentes).
+- STM32F411xC/xE (STMicroelectronics, DS10314): rango de alimentación y consumo del núcleo.
+- Nota: la lista de componentes (tabla 4) y la figura 7 del datasheet de TI corresponden al TPS62160 (ajustable).
+  Se aplican al TPS62162 (3,3 V fijo) por pertenecer a la misma familia; queda por validar con pruebas.
+
+## 1. Requisitos
+
+| Requisito | Valor | Origen |
+|---|---|---|
+| Tensión de entrada | 5 a 12 V | Decisión de diseño (el chip admite 3 a 17 V; el piso de 5 V viene de Q1) |
+| Tensión de salida | 3,3 V nominal | Versión fija del TPS62162 |
+| Precisión de salida | ±3 % en PWM; -3,5 % / +4 % en ahorro de energía | Datasheet TI, tabla 7.5 |
+| Corriente de salida | hasta 1 A | Capacidad del chip; no verificada en la placa |
+| Carga | STM32F411, VDD de 1,7 a 3,6 V | Datasheet ST |
+| Consumo del núcleo | ~10 mA a 100 MHz, periféricos apagados (100 µA/MHz) | Datasheet ST |
+| Carga típica | no baja de ~200 mA | **Supuesto de uso** (estimación del diseño, sin medir) |
+| Consumo total | a definir | Depende de periféricos, sensores y LEDs |
+| Ripple máximo | a definir; cuanto menor, mejor | Sensibilidad de IMU, barómetro y magnetómetro |
+| Inductor | apantallado (shielded) | Decisión de diseño: magnetómetro cercano |
+| Isat del inductor | ≥ IL(max) + 20 % | Criterio del datasheet TI, sec. 9.2.2.4 |
+| Filtro L-C | dentro de las combinaciones probadas | Datasheet TI, tabla 2 |
+
+Notas de la tabla:
+- La precisión de ±3 % se mide con VIN ≥ VOUT + 1 V. El rango de ahorro de energía se mide con Cout = 22 µF.
+  Ninguna de las dos incluye la regulación de línea y de carga.
+- En la salida, el rango resultante es 3,20 a 3,40 V en PWM y 3,18 a 3,43 V en ahorro de energía,
+  dentro del rango de 1,7 a 3,6 V del STM32F411.
+- Se diseña para 1 A porque la carga futura es incierta. El consumo real será mucho menor.
+- A partir de qué corriente el chip pasa a modo de ahorro de energía lo da la ecuación 9 del datasheet,
+  que no pudimos leer. Queda como pendiente.
+
+## 2. Inductor
+
+L1 = 2,2 µH nominal (combinación estándar con Cout = 22 µF, tabla 2 del datasheet).
+Alternativa: 3,3 µH, que el datasheet recomienda para tensiones de entrada bajas.
+Pendiente: confirmar con la figura 23 si 2,2 µH entrega 1 A completo con 5 V de entrada.
+Las cuentas usan L mínima = 2,2 µH − 20 % = 1,76 µH (tolerancia indicada por el datasheet).
+
+Combinaciones de la tabla 2 (valores nominales, con ±20 % de variación asumida):
+- 2,2 µH: válido con 10, 22, 47, 100 y 200 µF.
+- 3,3 µH: válido con 10, 22, 47 y 100 µF.
+
+## 3. Pendientes
+
+- [ ] Figura 23 (corriente máxima de salida): confirmar 2,2 µH contra 3,3 µH con 5 V de entrada.
+- [ ] Ecuación 9 y figuras 24, 25 y 32: punto de entrada al modo de ahorro de energía.
+- [ ] Figuras 20 y 21: frecuencia de conmutación real (el datasheet da 2,25 MHz típica).
+- [ ] Inductor concreto: la tabla 3 y la tabla 4 del datasheet dan corrientes distintas
+      para el mismo VLF3012ST-2R2M1R4 (1,9 A contra 1,4 A). Ir a la hoja del fabricante.
+- [ ] Capacitores: curvas de DC bias de los modelos concretos de C1 y C2.
+- [ ] Modelo de los sensores (barómetro, IMU, magnetómetro) y consumo de cada uno.
+- [ ] Cantidad de LEDs y corriente de cada uno.
+- [ ] Origen de la alimentación de 5-12 V (una batería 3S llega a 12,6 V cargada).
+- [ ] Ambiente de trabajo (temperatura ambiente, caja cerrada o abierta).
+- [ ] Medir la eficiencia real (hoy es un supuesto de 85 %).
+- [ ] Sumar R2 a la lista de piezas de la sección 0 de `proteccion_entrada.md`.
+
+## 4. Próximos renglones
+
+1. Corriente de saturación del inductor: IL(max) = Iout + ΔIL/2, más 20 % de margen.
+2. Capacitores C1 y C2: valor, tensión y DC bias.
+3. Pull-up de PG (R2).
+4. Requisitos mínimos de cada pieza, para aceptar reemplazos.
+5. Huellas.
