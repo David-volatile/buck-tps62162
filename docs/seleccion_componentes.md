@@ -71,7 +71,7 @@ El analisis del Indutor podria variar segun cuanto consume la carga (en este cas
 - [ ] Inductor concreto: la tabla 3 y la tabla 4 del datasheet dan corrientes distintas
       para el mismo VLF3012ST-2R2M1R4 (1,9 A contra 1,4 A). Ir a la hoja del fabricante.
 - [ ] Capacitores: curvas de DC bias de los modelos concretos de C1 y C2.
-- [ ] Modelo de los sensores (barómetro, IMU, magnetómetro) y consumo de cada uno.
+- [ ] Modelo de los sensores (barómetro, IMU, magnetómetro) y consumo de cada uno *(en desarrollo)*
 - [ ] Cantidad de LEDs y corriente de cada uno.
 - [ ] Origen de la alimentación de 5-12 V (una batería 3S llega a 12,6 V cargada).
 - [ ] Ambiente de trabajo (temperatura ambiente, caja cerrada o abierta).
