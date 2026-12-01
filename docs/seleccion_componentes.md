@@ -1,4 +1,4 @@
-# Selección del buck y sus componentes (U1, L1, C1, C2, R2)
+# Selección del convertidor Buck y dimensionamiento de sus componentes (U1, L1, C1, C2, R2)
 
 Selección y justificación de la etapa buck con el TPS62162: salida nominal de 3,3 V,
 hasta 1 A (capacidad del chip), con entrada de 5-12 V (objetivo de diseño; el chip admite 3-17 V).
@@ -26,7 +26,7 @@ Fuentes:
 | Corriente de salida | hasta 1 A | Capacidad del chip; no verificada en la placa |
 | Carga | STM32F411, VDD de 1,7 a 3,6 V | Datasheet ST |
 | Consumo del núcleo | ~10 mA a 100 MHz, periféricos apagados (100 µA/MHz) | Datasheet ST |
-| Carga típica | no baja de ~200 mA | **Supuesto de uso** (estimación del diseño, sin medir) |
+| Corriente total estimada | 200 mA | **Supuesto de uso** (estimación del diseño, sin medir) |
 | Consumo total | a definir | Depende de periféricos, sensores y LEDs |
 | Ripple máximo | a definir; cuanto menor, mejor | Sensibilidad de IMU, barómetro y magnetómetro |
 | Inductor | apantallado (shielded) | Decisión de diseño: magnetómetro cercano |
@@ -38,9 +38,8 @@ Notas de la tabla:
   Ninguna de las dos incluye la regulación de línea y de carga.
 - En la salida, el rango resultante es 3,20 a 3,40 V en PWM y 3,18 a 3,43 V en ahorro de energía,
   dentro del rango de 1,7 a 3,6 V del STM32F411.
-- Se diseña para 1 A porque la carga futura es incierta. El consumo real será mucho menor.
-- A partir de qué corriente el chip pasa a modo de ahorro de energía lo da la ecuación 9 del datasheet,
-  que no pudimos leer. Queda como pendiente.
+- Se diseña para 1 A porque el consumo futuro es incierto. El consumo real será mucho menor (contar con este margen no representa un inconveniente, sino una ventaja para escalar el diseño en futuras versiones)
+- A partir de qué corriente el chip pasa a modo de ahorro de energía lo da la ecuación 9 del datasheet, queda como pendiente.
 
 ## 2. Inductor
 
@@ -68,7 +67,7 @@ Combinaciones de la tabla 2 (valores nominales, con ±20 % de variación asumida
 - [ ] Medir la eficiencia real (hoy es un supuesto de 85 %).
 - [ ] Sumar R2 a la lista de piezas de la sección 0 de `proteccion_entrada.md`.
 
-## 4. Próximos renglones
+## 4. Próximos conceptos
 
 1. Corriente de saturación del inductor: IL(max) = Iout + ΔIL/2, más 20 % de margen.
 2. Capacitores C1 y C2: valor, tensión y DC bias.
