@@ -60,7 +60,7 @@ El analisis del Indutor podria variar segun cuanto consume la carga (en este cas
 - Vout: 3,3 V.
 - FSW: frecuencia nominal de conmutación.
 - Vout: corriente máxima que esperamos consumir.
-(Aun estamos construyendo un modelo de alimentación general, no significa que cometimos un error en usar el TPS62162, queremos simplemente que un diseño solido son acompañe en futuras versiones)
+- (Aun estamos construyendo un modelo de alimentación general, no significa que cometimos un error en usar el TPS62162, queremos simplemente que un diseño solido son acompañe en futuras versiones)
 
 ## 3. Pendientes
 
