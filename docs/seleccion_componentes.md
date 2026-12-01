@@ -103,7 +103,7 @@ No tiene carga mínima requerida: A diferencia de reguladores antiguos o fuentes
 
 Podemos considerar que nuestra decisión de elegir el **TPS62162 como convertidor Buck** está técnicamente fundamentada y resulta adecuada para los requisitos que tenemos actualmente.
 
-No obstante, todavía nos encontramos en una etapa temprana del desarrollo. Si por algún motivo necesitamos cambiar el regulador, eso no significa que hayamos perdido el tiempo ni que el trabajo realizado deje de ser útil. Así funciona el proceso de diseño: las decisiones se evalúan, se validan y, cuando es necesario, se revisan.
+**No obstante, todavía nos encontramos en una etapa temprana del desarrollo.** Si por algún motivo necesitamos cambiar el regulador, eso no significa que hayamos perdido el tiempo ni que el trabajo realizado deje de ser útil. Así funciona el proceso de diseño: las decisiones se evalúan, se validan y, cuando es necesario, se revisan.
 
 Además, todo el conocimiento adquirido durante este proceso puede trasladarse a otras aplicaciones y futuros proyectos. Incluso podríamos reutilizar el mismo regulador en diseños con especificaciones similares, pero con una demanda de corriente mayor, siempre que se mantenga dentro de sus límites eléctricos y térmicos.
 
