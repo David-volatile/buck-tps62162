@@ -52,6 +52,8 @@ Combinaciones de la tabla 2 (valores nominales, con ±20 % de variación asumida
 - 2,2 µH: válido con 10, 22, 47, 100 y 200 µF.
 - 3,3 µH: válido con 10, 22, 47 y 100 µF.
 
+El analisis del Indutor podria variar segun cuanto consume la carga (en este caso MCU, sensores y posiblemente LEDS)
+
 ## 3. Pendientes
 
 - [ ] Figura 23 (corriente máxima de salida): confirmar 2,2 µH contra 3,3 µH con 5 V de entrada.
