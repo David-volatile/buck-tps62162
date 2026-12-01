@@ -12,5 +12,7 @@ with P-MOSFET reverse polarity protection. Designed in KiCad 7.
   - `proteccion_entrada.md`: reverse polarity protection
   - `seleccion_componentes.md`: buck component selection (draft)
 
-## Status
-Schematic only. Not built, not tested. Values are traced to datasheets or marked as assumptions (see docs/).
+## Estado
+Solo es un esquema. No esta terminado, no está validado. Los valores datasheets o se indican como suposiciones (en docs/).
+
+
