@@ -39,7 +39,8 @@ Notas de la tabla:
 - En la salida, el rango resultante es 3,20 a 3,40 V en PWM y 3,18 a 3,43 V en ahorro de energía,
   dentro del rango de 1,7 a 3,6 V del STM32F411.
 - Se diseña para 1 A porque el consumo futuro es incierto. El consumo real será mucho menor (contar con este margen no representa un inconveniente, sino una ventaja para escalar el diseño en futuras versiones)
-- A partir de qué corriente el chip pasa a modo de ahorro de energía lo da la ecuación 9 del datasheet, queda como pendiente (esto es fundamental para saber en que modo está trabajando el TPS62162) Continuous Conduction Mode (CCM) para carga elevada y Power Save Mode (PSM para cargas ligeras) 
+- A partir de qué corriente el chip pasa a modo de ahorro de energía lo da la ecuación 9 del datasheet, queda como pendiente (esto es fundamental para saber en que modo está trabajando el TPS62162) Continuous Conduction Mode (CCM) para carga elevada y Power Save Mode (PSM para cargas ligeras)
+- *
 
 ## 2. Inductor
 
@@ -77,6 +78,14 @@ El analisis del Indutor podria variar segun cuanto consume la carga (en este cas
 - [ ] Medir la eficiencia real (hoy es un supuesto de 85 %).
 - [ ] Sumar R2 a la lista de piezas de la sección 0 de `proteccion_entrada.md`.
 
+
+## 3.1 Modelo de analisis y primera resolucion de "3. Pendientes"
+
+1 Modelo de los sensores (barómetro, IMU, magnetómetro) y consumo de cada uno.
+- Analisis:
+- sensor IMU de 6 ejes (giroscopio + acelerómetro): Nuestro candidado es ICM-42688-P porque es el mejor documentado: registros claros, especificaciones de ruido y notas de aplicación SPI/I2C, buenos drivers disponibles.
+- sensor BAROMETRO BMP388: Documentación, especificaciones solidas 
+
 ## 4. Próximos conceptos
 
 1. Corriente de saturación del inductor: IL(max) = Iout + ΔIL/2, más 20 % de margen.
@@ -84,3 +93,20 @@ El analisis del Indutor podria variar segun cuanto consume la carga (en este cas
 3. Pull-up de PG (R2).
 4. Requisitos mínimos de cada pieza, para aceptar reemplazos.
 5. Huellas.
+
+## 5. Conclusión sobre la elección TPS62162 (NO ES DEFINITIVA AL 100%)
+
+ Aunque usemos el modo de ahorro automático (PSM - Power Save Mode) El TPS62162 pasa automáticamente a modo PFM (modulación por frecuencia de pulsos) cuando la corriente de salida baja de unos 100 mA.
+ En ese régimen reduce la frecuencia de conmutación y mantiene una corriente de reposo de apenas 17 µA, evitando desperdiciar energía y manteniendo estable la tensión de 3,3 V incluso sin carga.
+
+No tiene carga mínima requerida: A diferencia de reguladores antiguos o fuentes lineales específicas, un buck síncrono moderno con modo PSM no pierde regulación si el circuito consume 50 µA o 50 mA.
+
+Podemos considerar que nuestra decisión de elegir el **TPS62162 como convertidor Buck** está técnicamente fundamentada y resulta adecuada para los requisitos que tenemos actualmente.
+
+No obstante, todavía nos encontramos en una etapa temprana del desarrollo. Si por algún motivo necesitamos cambiar el regulador, eso no significa que hayamos perdido el tiempo ni que el trabajo realizado deje de ser útil. Así funciona el proceso de diseño: las decisiones se evalúan, se validan y, cuando es necesario, se revisan.
+
+Además, todo el conocimiento adquirido durante este proceso puede trasladarse a otras aplicaciones y futuros proyectos. Incluso podríamos reutilizar el mismo regulador en diseños con especificaciones similares, pero con una demanda de corriente mayor, siempre que se mantenga dentro de sus límites eléctricos y térmicos.
+
+Por ejemplo, una aplicación futura podría incorporar dos microcontroladores que compartan el mismo riel de alimentación de 3,3 V, junto con sus respectivos periféricos y sensores.
+
+**El objetivo no es acertar a la primera con cada componente, sino desarrollar criterios de diseño que nos permitan justificar, evaluar y validar nuestras decisiones.**
