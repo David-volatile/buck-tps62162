@@ -96,11 +96,11 @@ El analisis del Indutor podria variar segun cuanto consume la carga (en este cas
 
 ## 4. Próximos conceptos
 
-1. Corriente de saturación del inductor: IL(max) = Iout + ΔIL/2, más 20 % de margen.
-2. Capacitores C1 y C2: valor, tensión y DC bias.
-3. Pull-up de PG (R2).
-4. Requisitos mínimos de cada pieza, para aceptar reemplazos.
-5. Huellas.
+A. Corriente de saturación del inductor: IL(max) = Iout + ΔIL/2, más 20 % de margen.
+B. Capacitores C1 y C2: valor, tensión y DC bias. 
+C. Pull-up de PG (R2).
+D. Requisitos mínimos de cada pieza, para aceptar reemplazos.
+E. Huellas.
 
 ## 5. Conclusión sobre la elección TPS62162 (NO ES DEFINITIVA AL 100%)
 
