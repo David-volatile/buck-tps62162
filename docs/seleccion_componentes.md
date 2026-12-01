@@ -6,7 +6,7 @@ Cada valor está respaldado por un datasheet o marcado como decisión de diseño
 El propio datasheet aclara que su capítulo de aplicación no forma parte de la especificación,
 así que todos los valores deben validarse con pruebas.
 
-> **Estado: borrador.** Faltan las secciones de corriente de saturación, capacitores, pull-up de PG y huellas.
+> **Estado: borrador.** > **Estado: borrador.** Faltan las secciones de capacitores, pull-up de PG y huellas.
 
 Fuentes:
 - TPS62160/61/62/63, "3-V to 17-V, 1-A Step-Down Converters with DCS-Control"
