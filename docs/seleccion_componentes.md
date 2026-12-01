@@ -39,7 +39,7 @@ Notas de la tabla:
 - En la salida, el rango resultante es 3,20 a 3,40 V en PWM y 3,18 a 3,43 V en ahorro de energía,
   dentro del rango de 1,7 a 3,6 V del STM32F411.
 - Se diseña para 1 A porque el consumo futuro es incierto. El consumo real será mucho menor (contar con este margen no representa un inconveniente, sino una ventaja para escalar el diseño en futuras versiones)
-- A partir de qué corriente el chip pasa a modo de ahorro de energía lo da la ecuación 9 del datasheet, queda como pendiente.
+- A partir de qué corriente el chip pasa a modo de ahorro de energía lo da la ecuación 9 del datasheet, queda como pendiente (esto es fundamental para saber en que modo está trabajando el TPS62162) Continuous Conduction Mode (CCM) para carga elevada y Power Save Mode (PSM para cargas ligeras) 
 
 ## 2. Inductor
 
