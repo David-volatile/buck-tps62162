@@ -40,8 +40,7 @@ Notas de la tabla:
   dentro del rango de 1,7 a 3,6 V del STM32F411.
 - Se diseña para 1 A porque el consumo futuro es incierto. El consumo real será mucho menor (contar con este margen no representa un inconveniente, sino una ventaja para escalar el diseño en futuras versiones)
 - A partir de qué corriente el chip pasa a modo de ahorro de energía lo da la ecuación 9 del datasheet, queda como pendiente (esto es fundamental para saber en que modo está trabajando el TPS62162) Continuous Conduction Mode (CCM) para carga elevada y Power Save Mode (PSM para cargas ligeras)
-- *
-
+  
 ## 1.1 Componentes
 
 | Pieza | Valor | Tamaño | Origen |
@@ -50,7 +49,6 @@ Notas de la tabla:
 | L1 | 2,2 µH (o 3,3 µH) | De 2,0 × 2,5 a 3,0 × 3,0 mm y de 1,2 a 1,5 mm de alto (familias tipo "3012" y "3015") | Datasheet TI, tabla 3 |
 | C1 | 10 µF, 25 V, cerámico | 0805 | Datasheet TI, tabla 4 |
 | C2 | 22 µF, 6,3 V, cerámico X7R o X5R | 0805 | Datasheet TI, tabla 4 y sec. 9.2.2.5.1 |
-
 
 ## 2. Inductor
 
