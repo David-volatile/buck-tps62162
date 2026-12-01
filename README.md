@@ -3,9 +3,14 @@
 5-12 V to 3.3 V / 1 A DC-DC buck converter board based on the TI TPS62162,
 with P-MOSFET reverse polarity protection. Designed in KiCad 7.
 
+## Schematic
+![Schematic](docs/esquematico.svg)
+
 ## Structure
-- `hardware/`: KiCad 7 project
+- `hardware/`: KiCad 7 projects
 - `docs/`: design justification
+  - `proteccion_entrada.md`: reverse polarity protection
+  - `seleccion_componentes.md`: buck component selection (draft)
 
 ## Status
-Schematic done. Pending: footprints, PCB layout and 3D model.
+Schematic only. Not built, not tested. Values are traced to datasheets or marked as assumptions (see docs/).

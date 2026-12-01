@@ -10,3 +10,4 @@ fp-info-cache
 *.swp
 *-bak
 *-bak
+\#auto_saved_files#
