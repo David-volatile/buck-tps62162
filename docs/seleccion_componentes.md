@@ -44,10 +44,10 @@ Notas de la tabla:
 
 ## 1. Requisitos
 
-| Pieza| Valor | Tamño | Origen |
+| Pieza | Valor | Tamño | Origen |
 |---|---|---|
 | U1 | TPS62162 | WSON-8 con pad térmico, cuerpo de 2,00 × 2,00 mm (DSG) | Datasheet TI |
-| L1 | 2,2 µH (o 3,3 µH) | Los inductores de TI miden de 2,0 × 2,5 a 3,0 × 3,0 mm, y de 1,2 a 1,5 mm de alto (familias tipo "3012" y "3015")| Datasheet TI, tabla 3 |
+| L1 | 2,2 µH (o 3,3 µH) | Los inductores de TI miden de 2,0 × 2,5 a 3,0 × 3,0 mm, y de 1,2 a 1,5 mm de alto (familias tipo "3012" y "3015")| Datasheet TI,   tabla 3 |
 | C1 | 10 µF, 25 V, cerámico | 0805 | Datasheet TI, tabla 3 |
 | C2 | 22 µF, 6,3 V, cerámico X7R o X5R | 0805 | Datasheet TI, tabla 4 y sec. 9.2.2.5.1 |
 
