@@ -107,6 +107,6 @@ No obstante, todavía nos encontramos en una etapa temprana del desarrollo. Si p
 
 Además, todo el conocimiento adquirido durante este proceso puede trasladarse a otras aplicaciones y futuros proyectos. Incluso podríamos reutilizar el mismo regulador en diseños con especificaciones similares, pero con una demanda de corriente mayor, siempre que se mantenga dentro de sus límites eléctricos y térmicos.
 
-Por ejemplo, una aplicación futura podría incorporar dos microcontroladores que compartan el mismo riel de alimentación de 3,3 V, junto con sus respectivos periféricos y sensores.
+**Por ejemplo, una aplicación futura podría incorporar dos microcontroladores que compartan el mismo riel de alimentación de 3,3 V, junto con sus respectivos periféricos y sensores.**
 
 **El objetivo no es acertar a la primera con cada componente, sino desarrollar criterios de diseño que nos permitan justificar, evaluar y validar nuestras decisiones.**
