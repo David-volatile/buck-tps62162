@@ -56,10 +56,10 @@ El analisis del Indutor podria variar segun cuanto consume la carga (en este cas
 
 ## 2.1 ¿Qué necesitamos saber para elegir el inductor?
 
-\(V_{IN}\): tensión de entrada. Nuestro objetivo contempla hasta 12V
-\(V_{OUT}\): 3,3 V.
-\(f_{SW}\): frecuencia nominal de conmutación.
-\(I_{OUT}\): corriente máxima que esperamos consumir.
+- Vin: tensión de entrada. Nuestro objetivo contempla hasta 12V
+- Vout: 3,3 V.
+- FSW: frecuencia nominal de conmutación.
+- Vout: corriente máxima que esperamos consumir.
 (Aun estamos construyendo un modelo de alimentación general, no significa que cometimos un error en usar el TPS62162, queremos simplemente que un diseño solido son acompañe en futuras versiones)
 
 ## 3. Pendientes
