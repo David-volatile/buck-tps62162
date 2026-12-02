@@ -104,6 +104,7 @@ E. Huellas.
 
 ## 5. Conclusión sobre la elección TPS62162 (hay que verificarlo en la placa)
 
+(*suposición*)
  Aunque usemos el modo de ahorro automático (PSM - Power Save Mode) El TPS62162 pasa automáticamente a modo PFM (modulación por frecuencia de pulsos) cuando la corriente de salida baja de unos 100 mA.
  En ese régimen reduce la frecuencia de conmutación y mantiene una corriente de reposo de apenas 17 µA, evitando desperdiciar energía y manteniendo estable la tensión de 3,3 V incluso sin carga.
 
