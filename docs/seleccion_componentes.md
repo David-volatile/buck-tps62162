@@ -107,8 +107,10 @@ E. Huellas.
 (*suposición*)
  Aunque usemos el modo de ahorro automático (PSM - Power Save Mode) El TPS62162 pasa automáticamente a modo PFM (modulación por frecuencia de pulsos) cuando la corriente de salida baja de unos 100 mA.
  En ese régimen reduce la frecuencia de conmutación y mantiene una corriente de reposo de apenas 17 µA, evitando desperdiciar energía y manteniendo estable la tensión de 3,3 V incluso sin carga.
-
+ 
+(*suposición*)
 No tiene carga mínima requerida: A diferencia de reguladores antiguos o fuentes lineales específicas, un buck síncrono moderno con modo PSM no pierde regulación si el circuito consume 50 µA o 50 mA.
+
 
 Podemos considerar que nuestra decisión de elegir el **TPS62162 como convertidor Buck** está técnicamente fundamentada y resulta adecuada para los requisitos que tenemos actualmente.
 
