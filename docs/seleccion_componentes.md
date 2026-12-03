@@ -6,7 +6,7 @@ Cada valor está respaldado por un datasheet o marcado como decisión de diseño
 El propio datasheet aclara que su capítulo de aplicación no forma parte de la especificación,
 así que todos los valores deben validarse con pruebas.
 
-> **Estado: borrador.** > **Estado: borrador.** Faltan las secciones de capacitores, pull-up de PG y huellas.
+> **Estado: borrador.** Faltan las secciones de capacitores, pull-up de PG y huellas.
 
 Fuentes:
 - TPS62160/61/62/63, "3-V to 17-V, 1-A Step-Down Converters with DCS-Control"
@@ -107,32 +107,12 @@ Vamos a desarrolarlo en breve, no necesariamente acá.
 
 Vamos a desarrolarlo en breve, no necesariamente acá.
 
-B. Barómetro — BMP388 
+**(El desarrollo e investigación detallada de cada componente se abordarán en apartados independientes)**
 
-Candidato seleccionado: BMP388 (Bosch Sensortec).
-
-Justificación:
-
-Documentación técnica y especificaciones de funcionamiento disponibles.
-
-Mediciones de presión y temperatura.
-
-Información sobre precisión, resolución y ruido.
-
-Posibilidad de integración con el STM32 mediante I2C o SPI.
-
-Aspectos por investigar:
-
--**(El desarrollo e investigación detallada de cada componente se abordarán en apartados independientes)**
-
-Consumo durante mediciones y en modo de reposo.
-
-Frecuencia de muestreo y tiempos de conversión.
-
-Configuración de sobremuestreo y filtrado.
-
-Requisitos de alimentación y desacoplamiento.
-
+-Consumo durante mediciones y en modo de reposo.
+-Frecuencia de muestreo y tiempos de conversión.
+-Configuración de sobremuestreo y filtrado.
+-Requisitos de alimentación y desacoplamiento.
 
 ## 4. Próximos conceptos
 
