@@ -61,8 +61,6 @@ Combinaciones de la tabla 2 (valores nominales, con ±20 % de variación asumida
 - 2,2 µH: válido con 10, 22, 47, 100 y 200 µF.
 - 3,3 µH: válido con 10, 22, 47 y 100 µF.
 
-El analisis del Indutor podria variar segun cuanto consume la carga (en este caso MCU, sensores y posiblemente LEDS)
-
 ## 2.1 ¿Qué necesitamos saber para elegir el inductor?
 
 - Vin: tensión de entrada. Nuestro objetivo contempla hasta 12V
@@ -89,10 +87,59 @@ El analisis del Indutor podria variar segun cuanto consume la carga (en este cas
 
 ## 3.1 Modelo de analisis y primera resolucion de "3. Pendientes"
 
-1 Modelo de los sensores (barómetro, IMU, magnetómetro) y consumo de cada uno.
-- Analisis:
-- sensor IMU de 6 ejes (giroscopio + acelerómetro): Nuestro candidado es ICM-42688-P porque es el mejor documentado: registros claros, especificaciones de ruido y notas de aplicación SPI/I2C, buenos drivers disponibles.
-- sensor BAROMETRO BMP388: Documentación, especificaciones solidas 
+A. IMU de 6 ejes — ICM-42688-P
+
+Candidato seleccionado: ICM-42688-P (TDK InvenSense).
+
+Justificacion:
+
+Documentación técnica detallada y accesible.
+
+Mapa de registros bien definido.
+
+Especificaciones de ruido y características de los sensores.
+
+Compatibilidad con interfaces SPI e I2C.
+
+Aspectos por investigar **(El desarrollo e investigación detallada de cada componente se abordarán en apartados independientes)**
+
+Consumo en los diferentes modos de funcionamiento.
+
+Configuración de frecuencia de muestreo (ODR).
+
+Ruido y estabilidad de las mediciones.
+
+Requisitos de alimentación y desacoplamiento.
+
+Comportamiento de las interrupciones y comunicación SPI.
+
+
+B. Barómetro — BMP388 
+
+Candidato seleccionado: BMP388 (Bosch Sensortec).
+
+Justificación:
+
+Documentación técnica y especificaciones de funcionamiento disponibles.
+
+Mediciones de presión y temperatura.
+
+Información sobre precisión, resolución y ruido.
+
+Posibilidad de integración con el STM32 mediante I2C o SPI.
+
+Aspectos por investigar:
+
+-**(El desarrollo e investigación detallada de cada componente se abordarán en apartados independientes)**
+
+Consumo durante mediciones y en modo de reposo.
+
+Frecuencia de muestreo y tiempos de conversión.
+
+Configuración de sobremuestreo y filtrado.
+
+Requisitos de alimentación y desacoplamiento.
+
 
 ## 4. Próximos conceptos
 
