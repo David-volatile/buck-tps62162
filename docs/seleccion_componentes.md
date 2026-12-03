@@ -87,32 +87,25 @@ Combinaciones de la tabla 2 (valores nominales, con ±20 % de variación asumida
 
 ## 3.1 Modelo de analisis y primera resolucion de "3. Pendientes"
 
-A. IMU de 6 ejes — ICM-42688-P
+### A. IMU de 6 ejes — ICM-42688-P
 
-Candidato seleccionado: ICM-42688-P (TDK InvenSense).
+**Candidato seleccionado:** ICM-42688-P (TDK InvenSense).
 
-Justificacion:
+**Justificación:** Se considera un buen candidato por su documentación técnica, mapa de registros, las especificaciones de ruido y la disponibilidad de información sobre sus interfaces SPI e I2C.
 
-Documentación técnica detallada y accesible.
+**Consumo energético:** Vamos a investigar el consumo del sensor en sus distintos modos de funcionamiento.
 
-Mapa de registros bien definido.
+Vamos a desarrolarlo en breve, no necesariamente acá.
 
-Especificaciones de ruido y características de los sensores.
+### B. Barómetro — BMP388
 
-Compatibilidad con interfaces SPI e I2C.
+**Candidato seleccionado:** BMP388 (Bosch Sensortec).
 
-Aspectos por investigar **(El desarrollo e investigación detallada de cada componente se abordarán en apartados independientes)**
+**Justificación:** Cuenta con documentación técnica detallada, especificaciones de precisión y resolución, medición de presión y temperatura, y compatibilidad con interfaces I2C y SPI.
 
-Consumo en los diferentes modos de funcionamiento.
+**Consumo energético:** Se analizará su consumo durante las mediciones.
 
-Configuración de frecuencia de muestreo (ODR).
-
-Ruido y estabilidad de las mediciones.
-
-Requisitos de alimentación y desacoplamiento.
-
-Comportamiento de las interrupciones y comunicación SPI.
-
+Vamos a desarrolarlo en breve, no necesariamente acá.
 
 B. Barómetro — BMP388 
 
