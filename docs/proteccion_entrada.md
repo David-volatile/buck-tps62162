@@ -150,8 +150,8 @@ queda como riesgo abierto.
 
 ## 10. Huellas 
 
-| Referencia | Huella asignada | Offset X | Offset Y | Alineación X | Alineación Y | Rotación | Escala X | Escala Y |
-|---|---|---:|---:|---|---|---:|---:|---:|
-| Q1 | Package_TO_SOT_SMD:SOT-23 | 0 | 0 | Centrado | Centrado | 0 | 0 |  |
-| R1 | Resistor_SMD:R_0603_1608Metric | 0 | 0 | Centrado | Centrado | 0 | 0 |  |
-| D1 | Diode_SMD:D_SOD-123 | 0 | 0 | Centrado | Centrado | 0 | 0 |  |
+| Referencia | Huella asignada | Estado |
+|---|---|---|
+| Q1 | `Package_TO_SOT_SMD:SOT-23` | Pendiente de verificación |
+| R1 | `Resistor_SMD:R_0603_1608Metric` | Asignada |
+| D1 | `Diode_SMD:D_SOD-123` | Asignada |
