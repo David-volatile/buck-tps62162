@@ -143,5 +143,5 @@ Además, todo el conocimiento adquirido durante este proceso puede trasladarse a
 **El objetivo no es acertar a la primera con cada componente, sino desarrollar criterios de diseño que nos permitan justificar, evaluar y validar nuestras decisiones.**
 
 ## 6 Huellas
-
+|---|---|---|
 | Q1 | Package_TO_SOT_SMD:SOT-23 | 1 = G, 2 = S, 3 = D (datasheet TSM2307CX, F2511) | Incluido en la librería | Asignada; falta comparar con el plano del fabricante |
