@@ -147,3 +147,11 @@ Con el rango 5-12 V, Q1 disipa como máximo unos 85 mW, con una caída de unos 0
 La protección contra polaridad invertida funciona por construcción: con la entrada invertida el MOSFET no se enciende.
 El zener es un seguro opcional. **No hay protección contra sobretensión** y el sobreimpulso al conectar en caliente
 queda como riesgo abierto.
+
+## 10. Huellas 
+
+| Referencia | Huella asignada | Offset X | Offset Y | Alineación X | Alineación Y | Rotación | Escala X | Escala Y |
+|---|---|---:|---:|---|---|---:|---:|---:|
+| Q1 | Package_TO_SOT_SMD:SOT-23 | 0 | 0 | Centrado | Centrado | 0 | 0 |  |
+| R1 | Resistor_SMD:R_0603_1608Metric | 0 | 0 | Centrado | Centrado | 0 | 0 |  |
+| D1 | Diode_SMD:D_SOD-123 | 0 | 0 | Centrado | Centrado | 0 | 0 |  |
