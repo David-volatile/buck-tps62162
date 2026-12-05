@@ -146,5 +146,5 @@ Además, todo el conocimiento adquirido durante este proceso puede trasladarse a
 
 | Referencia | Huella asignada | Estado |
 |---|---|---|
-| Q1 | `Capacitor_SMD:C_1206_3216Metric` | Pendiente de verificación |
+| C1 | `Capacitor_SMD:C_1206_3216Metric` | Pendiente de verificación |
 
